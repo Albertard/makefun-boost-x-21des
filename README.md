@@ -12,7 +12,12 @@ every make.fun post answered.
 
 ## Posts
 
-Quote posts are listed in `POSTS.json` once they are live on X.
+Quote posts are listed in `POSTS.json`:
+
+- https://x.com/Albertardira_/status/2135400147823866334
+- https://x.com/Albertardira_/status/2135400664998215898
+- https://x.com/Albertardira_/status/2135400976324669568
+- https://x.com/Albertardira_/status/2135401251722711205
 
 ## Program
 
